@@ -10,15 +10,13 @@ public partial class _Default : System.Web.UI.Page
     protected void Page_Load(object sender, EventArgs e)
     {
 
-    }
-    protected void TextBox1_TextChanged(object sender, EventArgs e)
-    {
 
     }
-    protected void Button1_Click(object sender, EventArgs e)
+    protected void Button1_Click1(object sender, EventArgs e)
     {
-        if (TextBox1.Text != null) { 
-            
+        if (TextBox1.Text != null)
+        {
+            Response.Write("Hello, " + TextBox1.Text);
         }
     }
 }

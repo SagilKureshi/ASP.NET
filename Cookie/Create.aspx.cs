@@ -11,13 +11,11 @@ public partial class _Default : System.Web.UI.Page
     {
 
     }
-    protected void Button_Click(object sender, EventArgs e)
+    protected void Button1_Click(object sender, EventArgs e)
     {
         Response.Cookies["ck_nm"].Value = TextBox1.Text;
         Response.Write("Cookie Created :- ");
-    }
-    protected void Button1_Click(object sender, EventArgs e)
-    {
-        Response.Redirect("Defaul2.aspx.cs");
+        Response.Cookies["ck_nm"].Expires = DateTime.Now.AddSeconds(30);
+        Response.Redirect("Display.aspx");
     }
 }

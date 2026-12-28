@@ -8,8 +8,8 @@
 </head>
 <body>
     <form id="form1" runat="server">
-    <div>
-        <p>Select Option:</p>
+  <div>
+    <p>Select Option:</p>
 
     <asp:CheckBoxList ID="CheckBoxList1" runat="server">
         <asp:ListItem>BBA</asp:ListItem>
@@ -19,14 +19,14 @@
 
     <p>Enter Your Date:</p>
 
-    <asp:TextBox ID="TextBox1" runat="server" TextMode="Date" OnTextChanged="TextBox1_TextChanged"></asp:TextBox>
+    <asp:TextBox ID="TextBox1" runat="server" TextMode="Date"></asp:TextBox>
 
   <asp:RangeValidator
     ID="RangeValidator1"
     runat="server"
     ControlToValidate="TextBox1"
     Type="Date"
-    MinimumValue="2000-01-01"
+    MinimumValue="01/01/2000"
     ErrorMessage="Please enter a valid date between 01/01/2000 and today."
     ForeColor="Red">
 </asp:RangeValidator>
@@ -36,7 +36,7 @@
 
     <asp:ValidationSummary ID="ValidationSummary1"
         runat="server" ForeColor="Red" />
-    </div>
+</div>
     </form>
 </body>
 </html>

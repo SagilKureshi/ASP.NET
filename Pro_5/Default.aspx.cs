@@ -12,24 +12,18 @@ public partial class _Default : System.Web.UI.Page
         if (!IsPostBack)
         {
             RangeValidator1.MaximumValue =
-                DateTime.Today.ToString("yyyy-MM-dd",
+                DateTime.Today.ToString("MM/dd/yyyy",
                 System.Globalization.CultureInfo.InvariantCulture);
         }
     }
-    protected void TextBox1_TextChanged(object sender, EventArgs e)
-    {
-
-    }
     protected void Button1_Click(object sender, EventArgs e)
     {
-        foreach (ListItem li in CheckBoxList1.Items)
-        {
-            if (li.Selected)
-            {
+        foreach(ListItem li in CheckBoxList1.Items){
+            if(li.Selected){
                 Response.Write(li + " ");
             }
         }
 
-
+        
     }
 }

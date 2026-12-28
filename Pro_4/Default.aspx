@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="Default.aspx.cs" Inherits="_Default" %>
+﻿    <%@ Page Language="C#" AutoEventWireup="true" CodeFile="Default.aspx.cs" Inherits="_Default" %>
 
 <!DOCTYPE html>
 
@@ -9,7 +9,7 @@
 <body>
     <form id="form1" runat="server">
     <div>
-        <p>Enter Your Password:</p>
+    <p>Enter Your Password:</p>
     <asp:TextBox ID="TextBox1" runat="server" TextMode="Password"></asp:TextBox>
 
     <p>Enter Your Confirm Password:</p>
@@ -33,7 +33,7 @@
         ID="RegularExpressionValidator1"
         runat="server"
         ControlToValidate="TextBox3"
-        ValidationExpression="^\+91\s?\d{10}$"
+        ValidationExpression="^\+91\s\d{5}\s\d{5}$"
         ErrorMessage="Enter Your Phone Number in Proper Format"
         ForeColor="Red">
     </asp:RegularExpressionValidator>
@@ -46,7 +46,7 @@
         ID="ValidationSummary1"
         runat="server"
         ForeColor="Red" />
-    </div>
+</div>
     </form>
 </body>
 </html>

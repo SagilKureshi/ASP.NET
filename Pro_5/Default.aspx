@@ -31,12 +31,15 @@
     ForeColor="Red">
 </asp:RangeValidator>
 
-    <asp:Button ID="Button1" runat="server"
-        Text="Submit" OnClick="Button1_Click" />
-
-    <asp:ValidationSummary ID="ValidationSummary1"
-        runat="server" ForeColor="Red" />
 </div>
+        <div style="margin-left: 160px">
+
+    <asp:Button ID="Button1" runat="server"
+        Text="Submit" OnClick="Button1_Click" Height="19px" />
+
+            <asp:ValidationSummary ID="ValidationSummary1"
+        runat="server" ForeColor="Red" />
+        </div>
     </form>
 </body>
 </html>

@@ -3,26 +3,25 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio 2013
 VisualStudioVersion = 12.0.21005.1
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "p12", "http://localhost:24706", "{1F3CA242-1F78-4B76-AB76-51D3F4A59C7D}"
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "Pro_12", "http://localhost:18147", "{6FA3DF62-37F7-4A14-ACE5-BA31376FD8B3}"
 	ProjectSection(WebsiteProperties) = preProject
 		UseIISExpress = "true"
 		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.5"
-		Debug.AspNetCompiler.VirtualPath = "/localhost_24706"
-		Debug.AspNetCompiler.PhysicalPath = "E:\bhavin\p12\"
-		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_24706\"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_18147"
+		Debug.AspNetCompiler.PhysicalPath = "E:\SAGIL\ASP.NET\Pro_12\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_18147\"
 		Debug.AspNetCompiler.Updateable = "true"
 		Debug.AspNetCompiler.ForceOverwrite = "true"
 		Debug.AspNetCompiler.FixedNames = "false"
 		Debug.AspNetCompiler.Debug = "True"
-		Release.AspNetCompiler.VirtualPath = "/localhost_24706"
-		Release.AspNetCompiler.PhysicalPath = "E:\bhavin\p12\"
-		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_24706\"
+		Release.AspNetCompiler.VirtualPath = "/localhost_18147"
+		Release.AspNetCompiler.PhysicalPath = "E:\SAGIL\ASP.NET\Pro_12\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_18147\"
 		Release.AspNetCompiler.Updateable = "true"
 		Release.AspNetCompiler.ForceOverwrite = "true"
 		Release.AspNetCompiler.FixedNames = "false"
 		Release.AspNetCompiler.Debug = "False"
-		SlnRelativePath = "E:\bhavin\p12\"
-		DefaultWebSiteLanguage = "Visual C#"
+		SlnRelativePath = "E:\SAGIL\ASP.NET\Pro_12\"
 	EndProjectSection
 EndProject
 Global
@@ -30,8 +29,8 @@ Global
 		Debug|Any CPU = Debug|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{1F3CA242-1F78-4B76-AB76-51D3F4A59C7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{1F3CA242-1F78-4B76-AB76-51D3F4A59C7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6FA3DF62-37F7-4A14-ACE5-BA31376FD8B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6FA3DF62-37F7-4A14-ACE5-BA31376FD8B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

@@ -16,7 +16,6 @@ public partial class _Default : System.Web.UI.Page
         if (ListBox1.SelectedIndex != -1)
         {
             ListBox2.Items.Add(ListBox1.SelectedValue);
-            ListBox1.Items.RemoveAt(ListBox1.SelectedIndex);
         }
     }
     protected void Button2_Click(object sender, EventArgs e)

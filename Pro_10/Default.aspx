@@ -15,13 +15,13 @@
         <asp:TextBox ID="TextBox2" runat="server"></asp:TextBox>
 
         <asp:RegularExpressionValidator
-             ID="RegularExpressionValidator3" ForeColor="Red" runat="server" ControlToValidate="TextBox2" ValidationExpression="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$" ErrorMessage="Please Enter Valid e-main address">
+             ID="RegularExpressionValidator3" ForeColor="Red" runat="server" ControlToValidate="TextBox2"
+             ValidationExpression="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$" ErrorMessage="Please Enter Valid e-main address">
         </asp:RegularExpressionValidator>
     
     </div>
         <p style="margin-left: 80px">
     
-        <asp:Label ID="Label1" runat="server" Text="Enter Your Phone NO. "></asp:Label>
         <asp:TextBox ID="TextBox1" runat="server" OnTextChanged="TextBox1_TextChanged"></asp:TextBox>
     
             <asp:RegularExpressionValidator
@@ -32,6 +32,8 @@
                 ErrorMessage="Enter Your Phone Number in Proper Format [Ex. +91 87341 *****]"
                 ForeColor="Red">
             </asp:RegularExpressionValidator>
+    
+        <asp:Label ID="Label1" runat="server" Text="Enter Your Phone NO. "></asp:Label>
         </p>
 
         <p style="margin-left: 80px">
